@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Palestine Information Card</title>
+  <style>
+    /* ---- Global Styles ---- */
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(135deg, #006400 20%, #ffffff 80%);
+      color: #222;
+      margin: 0;
+      padding: 40px 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    /* ---- Main Card ---- */
+    .card {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+      width: 85%;
+      max-width: 850px;
+      padding: 30px 40px;
+      border-top: 10px solid #b22222;
+      animation: fadeIn 1s ease;
+    }
+
+    /* ---- Animation ---- */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ---- Headings ---- */
+    h1 {
+      text-align: center;
+      color: #006400;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      margin-bottom: 15px;
+    }
+
+    h2 {
+      color: #b22222;
+      border-left: 5px solid #2e8b57;
+      padding-left: 10px;
+      margin-top: 35px;
+      margin-bottom: 10px;
+    }
+
+    /* ---- Images ---- */
+    img {
+      display: block;
+      margin: 15px auto;
+      border-radius: 10px;
+      border: 2px solid #ccc;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    /* ---- List ---- */
+    ul {
+      background-color: #f7f9f8;
+      padding: 20px 30px;
+      border-radius: 10px;
+      border-left: 4px solid #006400;
+      list-style-type: square;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    li {
+      margin-bottom: 10px;
+      font-size: 16px;
+    }
+
+    /* ---- Paragraphs ---- */
+    p {
+      text-align: justify;
+      font-size: 17px;
+      line-height: 1.7;
+      margin-top: 15px;
+      color: #333;
+    }
+
+    strong {
+      color: #b22222;
+    }
+
+    em {
+      color: #006400;
+      font-weight: bold;
+    }
+
+    /* ---- Footer ---- */
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 14px;
+      color: #777;
+      border-top: 1px solid #ccc;
+      padding-top: 15px;
+    }
+
+    footer a {
+      color: #b22222;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <!-- 1. Title -->
+    <h1>State of Palestine</h1>
+
+    <!-- 2. Section: Map -->
+    <h2>Map</h2>
+    <img src="MAP_PALASTINE.jpg" alt="Map of Palestine" width="400">
+
+    <!-- 3. Section: Flag -->
+    <h2>Flag</h2>
+    <img src="palestine_flag.jpg" alt="Flag of Palestine" width="300">
+
+    <!-- 4. Section: Key Informations -->
+    <h2>Key Informations</h2>
+    <ul>
+      <li><strong>Capital:</strong> Al-Quds</li>
+      <li><strong>Area:</strong> 27,027 km²</li>
+      <li><strong>Official Language:</strong> Arabic</li>
+      <li><strong>Religion:</strong> Islam (predominant) & Christianity</li>
+      <li><strong>Main Cities:</strong> Al-Quds, Gaza, Ramallah, Nablus</li>
+    </ul>
+
+    <!-- 5. Section: Brief History -->
+    <h2 id="point1">Brief History</h2>
+    <p>
+      The <strong>State of Palestine</strong> has a long and rich history that dates back thousands of years.
+      It is located at the crossroads of <em>Asia, Africa, and Europe</em>, which has made it a center of trade and culture
+      since ancient times.
+    </p>
+    <p>
+      Throughout its history, <b>Palestine</b> has been ruled by various civilizations and empires — from the Canaanites to the
+      Ottomans — each leaving an indelible mark on its cultural heritage.
+    </p>
+    <p>
+      Today, the Palestinian people continue to <strong>struggle for independence</strong> and seek international
+      recognition as a sovereign state, with <em>Al-Quds</em> as its eternal capital.
+    </p>
+
+    <!-- 6. Footer with link to Exercise 2 -->
+    <footer>
+      © 2025 Palestine Information Card | Designed with ❤️ for Peace <br>
+      <a href="Lab1_Exo2.html">→ Go to Gaza Genocide Page</a>
+    </footer>
+  </div>
+</body>
+</html>

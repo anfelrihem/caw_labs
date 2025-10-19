@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gaza Genocide</title>
+  <style>
+    /* ---- Global Styles ---- */
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(135deg, #006400 20%, #ffffff 80%);
+      color: #222;
+      margin: 0;
+      padding: 40px 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    /* ---- Main Card ---- */
+    .card {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+      width: 85%;
+      max-width: 850px;
+      padding: 30px 40px;
+      border-top: 10px solid #b22222;
+      animation: fadeIn 1s ease;
+    }
+
+    /* ---- Animation ---- */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ---- Titles ---- */
+    h1 {
+      text-align: center;
+      color: #b22222;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      margin-bottom: 15px;
+    }
+
+    h2 {
+      color: #006400;
+      border-left: 5px solid #b22222;
+      padding-left: 10px;
+      margin-top: 35px;
+      margin-bottom: 10px;
+    }
+
+    /* ---- Paragraphs ---- */
+    p {
+      text-align: justify;
+      font-size: 17px;
+      line-height: 1.7;
+      margin-top: 15px;
+      color: #333;
+    }
+
+    /* ---- Images ---- */
+    img {
+      display: block;
+      margin: 20px auto;
+      border-radius: 10px;
+      border: 2px solid #ccc;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    /* ---- Video ---- */
+    video {
+      display: block;
+      margin: 25px auto;
+      border-radius: 10px;
+      width: 100%;
+      max-width: 600px;
+      border: 3px solid #b22222;
+    }
+
+    /* ---- List ---- */
+    ul {
+      background-color: #f7f9f8;
+      padding: 20px 30px;
+      border-radius: 10px;
+      border-left: 4px solid #006400;
+      list-style-type: square;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    li {
+      margin-bottom: 10px;
+      font-size: 16px;
+    }
+
+    /* ---- Links ---- */
+    a {
+      color: #b22222;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* ---- Footer ---- */
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 14px;
+      color: #777;
+      border-top: 1px solid #ccc;
+      padding-top: 15px;
+    }
+
+    footer a {
+      color: #006400;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="card" id="Top">
+    <h1>Main Content</h1>
+
+    <p>
+      The ongoing <strong>genocide in Gaza</strong> has led to catastrophic losses since <em>October 7</em>.
+      More than <b>40,000 civilians</b> have been killed, including over <strong>15,000 children</strong> and
+      <strong>8,000 women</strong>. Thousands of homes, schools, hospitals, and mosques have been destroyed,
+      leaving millions displaced without food, water, or shelter.
+    </p>
+
+    <!-- Invalid image example -->
+    <img src="invalid_image.png" alt="Image not found - displaying alt text" width="500">
+
+    <p>
+      According to humanitarian organizations like 
+      <a href="https://www.sehatty.ps/public" target="_blank">Sehatty.ps</a> and 
+      <a href="https://aja.ws/8y8alt" target="_blank">Al Jazeera</a>,
+      Gaza’s infrastructure has been almost completely devastated, with 70% of buildings reduced to rubble.
+    </p>
+
+    <!-- Valid image example -->
+    <img src="gaza_destruction.jpg" alt="Destruction in Gaza" width="500">
+
+    <!-- Image inside paragraph -->
+    <p>
+      This tragic situation <img src="gaza_destruction.jpg" alt="Gaza destruction" width="200" align="middle">
+      illustrates the immense suffering of the Palestinian population and the collapse of vital infrastructure.
+    </p>
+
+    <h2>Famine and Humanitarian Crisis</h2>
+    <video src="gaza_famine.mp4" controls autoplay></video>
+
+    <h1>Links & Resources</h1>
+    <ul>
+      <li><a href="https://alqassam.ps/" target="_blank">Al Qassam Official Website</a></li>
+      <li><a href="Lab1_Exo1.html">Palestine Information Card (Exercise 1)</a></li>
+      <li><a href="Lab1_Exo1.html#point1">Go to 'Brief History' in Exercise 1</a></li>
+      <li><a href="#Top">Go to Top</a></li>
+      <li><a href="https://www.un.org/en/" target="_blank">UN Official Website</a></li>
+    </ul>
+
+    <footer>
+      © 2025 Gaza Genocide Awareness | Designed with ❤️ for Humanity <br>
+      <a href="Lab1_Exo1.html">← Back to Palestine Information Page</a>
+    </footer>
+  </div>
+</body>
+</html>
+
